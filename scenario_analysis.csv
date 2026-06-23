@@ -1,0 +1,5 @@
+risk_category,base_customers_count,scenario_customers_count,change,income_drop,installment_increase
+Very High Risk,171,212,41,20%,10%
+Medium Risk,161,110,-51,20%,10%
+High Risk,147,165,18,20%,10%
+Low Risk,21,13,-8,20%,10%

@@ -1,0 +1,3 @@
+risk_category,customers_count,avg_income,avg_dti,avg_ltv,avg_risk_score
+High Risk,1,12000.0,0.62,0.8,56.28
+Medium Risk,2,7000.0,0.54,0.69,43.58

@@ -1,0 +1,7 @@
+risk_category,customers_count,installment_increase
+Medium Risk,2,10%
+High Risk,1,10%
+Medium Risk,2,20%
+High Risk,1,20%
+Medium Risk,2,30%
+High Risk,1,30%
